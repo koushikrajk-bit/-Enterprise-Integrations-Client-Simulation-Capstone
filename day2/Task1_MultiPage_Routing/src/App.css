@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #263247;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #dbeafe;
+  font-weight: 600;
+}
+
+.nav-links a.active {
+  color: white;
+  border-bottom: 2px solid #60a5fa;
+  padding-bottom: 5px;
+}
+
+.main-content {
+  width: 88%;
+  max-width: 1100px;
+  margin: 25px auto;
+  flex: 1;
+}
+
+.breadcrumbs {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.page h1 {
+  color: #172554;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.page > p {
+  color: #64748b;
+}
+
+.hero-card,
+.product-card,
+.form-card {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  margin-top: 22px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.product-card h2 {
+  color: #1e3a8a;
+  font-size: 19px;
+}
+
+.detail-card {
+  max-width: 500px;
+}
+
+.primary-button,
+button {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+.primary-button:hover,
+button:hover {
+  background: #1d4ed8;
+  text-decoration: none;
+}
+
+.form-card {
+  max-width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-card label {
+  font-weight: bold;
+}
+
+.form-card input,
+select {
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+select {
+  margin-left: 10px;
+}
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  background: #172554;
+  color: #dbeafe;
+  margin-top: 35px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .main-content {
+    width: 92%;
+  }
+}

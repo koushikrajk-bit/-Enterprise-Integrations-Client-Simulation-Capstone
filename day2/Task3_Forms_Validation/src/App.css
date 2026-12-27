@@ -1,0 +1,115 @@
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 6%;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.main-content {
+  width: min(100% - 32px, 650px);
+  margin: 30px auto;
+  flex: 1;
+}
+
+.page h1 {
+  color: #172554;
+}
+
+.page p {
+  color: #64748b;
+}
+
+.form-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-card label,
+legend {
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-card input:not([type="radio"]):not([type="checkbox"]),
+.form-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.form-card input[aria-invalid="true"],
+.form-card select[aria-invalid="true"] {
+  border-color: #dc2626;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+fieldset {
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 14px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 8px 0;
+}
+
+.form-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.form-card button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.success-message {
+  background: #dcfce7;
+  color: #166534;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 18px 0;
+}
+
+.footer {
+  background: #e2e8f0;
+  text-align: center;
+  padding: 18px;
+  color: #475569;
+}

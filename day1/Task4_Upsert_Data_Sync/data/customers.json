@@ -1,0 +1,302 @@
+[
+    {
+        "external_id": "EXT-001",
+        "name": "Customer 001",
+        "email": "customer001@example.com",
+        "company": "Company 001"
+    },
+    {
+        "external_id": "EXT-002",
+        "name": "Customer 002",
+        "email": "customer002@example.com",
+        "company": "Company 002"
+    },
+    {
+        "external_id": "EXT-003",
+        "name": "Customer 003",
+        "email": "customer003@example.com",
+        "company": "Company 003"
+    },
+    {
+        "external_id": "EXT-004",
+        "name": "Customer 004",
+        "email": "customer004@example.com",
+        "company": "Company 004"
+    },
+    {
+        "external_id": "EXT-005",
+        "name": "Customer 005",
+        "email": "customer005@example.com",
+        "company": "Company 005"
+    },
+    {
+        "external_id": "EXT-006",
+        "name": "Customer 006",
+        "email": "customer006@example.com",
+        "company": "Company 006"
+    },
+    {
+        "external_id": "EXT-007",
+        "name": "Customer 007",
+        "email": "customer007@example.com",
+        "company": "Company 007"
+    },
+    {
+        "external_id": "EXT-008",
+        "name": "Customer 008",
+        "email": "customer008@example.com",
+        "company": "Company 008"
+    },
+    {
+        "external_id": "EXT-009",
+        "name": "Customer 009",
+        "email": "customer009@example.com",
+        "company": "Company 009"
+    },
+    {
+        "external_id": "EXT-010",
+        "name": "Customer 010",
+        "email": "customer010@example.com",
+        "company": "Company 010"
+    },
+    {
+        "external_id": "EXT-011",
+        "name": "Customer 011",
+        "email": "customer011@example.com",
+        "company": "Company 011"
+    },
+    {
+        "external_id": "EXT-012",
+        "name": "Customer 012",
+        "email": "customer012@example.com",
+        "company": "Company 012"
+    },
+    {
+        "external_id": "EXT-013",
+        "name": "Customer 013",
+        "email": "customer013@example.com",
+        "company": "Company 013"
+    },
+    {
+        "external_id": "EXT-014",
+        "name": "Customer 014",
+        "email": "customer014@example.com",
+        "company": "Company 014"
+    },
+    {
+        "external_id": "EXT-015",
+        "name": "Customer 015",
+        "email": "customer015@example.com",
+        "company": "Company 015"
+    },
+    {
+        "external_id": "EXT-016",
+        "name": "Customer 016",
+        "email": "customer016@example.com",
+        "company": "Company 016"
+    },
+    {
+        "external_id": "EXT-017",
+        "name": "Customer 017",
+        "email": "customer017@example.com",
+        "company": "Company 017"
+    },
+    {
+        "external_id": "EXT-018",
+        "name": "Customer 018",
+        "email": "customer018@example.com",
+        "company": "Company 018"
+    },
+    {
+        "external_id": "EXT-019",
+        "name": "Customer 019",
+        "email": "customer019@example.com",
+        "company": "Company 019"
+    },
+    {
+        "external_id": "EXT-020",
+        "name": "Customer 020",
+        "email": "customer020@example.com",
+        "company": "Company 020"
+    },
+    {
+        "external_id": "EXT-021",
+        "name": "Customer 021",
+        "email": "customer021@example.com",
+        "company": "Company 021"
+    },
+    {
+        "external_id": "EXT-022",
+        "name": "Customer 022",
+        "email": "customer022@example.com",
+        "company": "Company 022"
+    },
+    {
+        "external_id": "EXT-023",
+        "name": "Customer 023",
+        "email": "customer023@example.com",
+        "company": "Company 023"
+    },
+    {
+        "external_id": "EXT-024",
+        "name": "Customer 024",
+        "email": "customer024@example.com",
+        "company": "Company 024"
+    },
+    {
+        "external_id": "EXT-025",
+        "name": "Customer 025",
+        "email": "customer025@example.com",
+        "company": "Company 025"
+    },
+    {
+        "external_id": "EXT-026",
+        "name": "Customer 026",
+        "email": "customer026@example.com",
+        "company": "Company 026"
+    },
+    {
+        "external_id": "EXT-027",
+        "name": "Customer 027",
+        "email": "customer027@example.com",
+        "company": "Company 027"
+    },
+    {
+        "external_id": "EXT-028",
+        "name": "Customer 028",
+        "email": "customer028@example.com",
+        "company": "Company 028"
+    },
+    {
+        "external_id": "EXT-029",
+        "name": "Customer 029",
+        "email": "customer029@example.com",
+        "company": "Company 029"
+    },
+    {
+        "external_id": "EXT-030",
+        "name": "Customer 030",
+        "email": "customer030@example.com",
+        "company": "Company 030"
+    },
+    {
+        "external_id": "EXT-031",
+        "name": "Customer 031",
+        "email": "customer031@example.com",
+        "company": "Company 031"
+    },
+    {
+        "external_id": "EXT-032",
+        "name": "Customer 032",
+        "email": "customer032@example.com",
+        "company": "Company 032"
+    },
+    {
+        "external_id": "EXT-033",
+        "name": "Customer 033",
+        "email": "customer033@example.com",
+        "company": "Company 033"
+    },
+    {
+        "external_id": "EXT-034",
+        "name": "Customer 034",
+        "email": "customer034@example.com",
+        "company": "Company 034"
+    },
+    {
+        "external_id": "EXT-035",
+        "name": "Customer 035",
+        "email": "customer035@example.com",
+        "company": "Company 035"
+    },
+    {
+        "external_id": "EXT-036",
+        "name": "Customer 036",
+        "email": "customer036@example.com",
+        "company": "Company 036"
+    },
+    {
+        "external_id": "EXT-037",
+        "name": "Customer 037",
+        "email": "customer037@example.com",
+        "company": "Company 037"
+    },
+    {
+        "external_id": "EXT-038",
+        "name": "Customer 038",
+        "email": "customer038@example.com",
+        "company": "Company 038"
+    },
+    {
+        "external_id": "EXT-039",
+        "name": "Customer 039",
+        "email": "customer039@example.com",
+        "company": "Company 039"
+    },
+    {
+        "external_id": "EXT-040",
+        "name": "Customer 040",
+        "email": "customer040@example.com",
+        "company": "Company 040"
+    },
+    {
+        "external_id": "EXT-041",
+        "name": "Customer 041",
+        "email": "customer041@example.com",
+        "company": "Company 041"
+    },
+    {
+        "external_id": "EXT-042",
+        "name": "Customer 042",
+        "email": "customer042@example.com",
+        "company": "Company 042"
+    },
+    {
+        "external_id": "EXT-043",
+        "name": "Customer 043",
+        "email": "customer043@example.com",
+        "company": "Company 043"
+    },
+    {
+        "external_id": "EXT-044",
+        "name": "Customer 044",
+        "email": "customer044@example.com",
+        "company": "Company 044"
+    },
+    {
+        "external_id": "EXT-045",
+        "name": "Customer 045",
+        "email": "customer045@example.com",
+        "company": "Company 045"
+    },
+    {
+        "external_id": "EXT-046",
+        "name": "Customer 046",
+        "email": "customer046@example.com",
+        "company": "Company 046"
+    },
+    {
+        "external_id": "EXT-047",
+        "name": "Customer 047",
+        "email": "customer047@example.com",
+        "company": "Company 047"
+    },
+    {
+        "external_id": "EXT-048",
+        "name": "Customer 048",
+        "email": "customer048@example.com",
+        "company": "Company 048"
+    },
+    {
+        "external_id": "EXT-049",
+        "name": "Customer 049",
+        "email": "customer049@example.com",
+        "company": "Company 049"
+    },
+    {
+        "external_id": "EXT-050",
+        "name": "Customer 050",
+        "email": "customer050@example.com",
+        "company": "Company 050"
+    }
+]
