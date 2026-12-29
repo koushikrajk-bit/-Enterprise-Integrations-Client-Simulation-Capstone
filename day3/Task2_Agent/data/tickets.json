@@ -1,0 +1,20 @@
+[
+    {
+        "ticket_id": 1,
+        "customer": "Demo Customer",
+        "issue": "Refund request",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 2,
+        "customer": "Evaluation Customer 01",
+        "issue": "Evaluation refund request",
+        "status": "Open"
+    },
+    {
+        "ticket_id": 3,
+        "customer": "Evaluation Customer 02",
+        "issue": "Evaluation delivery issue",
+        "status": "Open"
+    }
+]

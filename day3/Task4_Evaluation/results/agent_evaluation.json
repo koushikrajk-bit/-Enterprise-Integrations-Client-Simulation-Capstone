@@ -1,0 +1,106 @@
+{
+    "summary": {
+        "total_tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "errors": 0,
+        "success_rate_percent": 100.0,
+        "average_latency_ms": 2554.75,
+        "audit_entries_added": 10,
+        "audit_log_verified": true,
+        "external_inference_api_cost": 0,
+        "cost_note": "Local Ollama inference; no external inference API charges measured. Electricity and hardware costs excluded."
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "test_name": "Knowledge retrieval - refund period",
+            "tool": "search_knowledge",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 6706.15,
+            "status": "PASS"
+        },
+        {
+            "test_id": 2,
+            "test_name": "Knowledge retrieval - delivery",
+            "tool": "search_knowledge",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 6560.74,
+            "status": "PASS"
+        },
+        {
+            "test_id": 3,
+            "test_name": "Refund policy check",
+            "tool": "check_refund_policy",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 12236.77,
+            "status": "PASS"
+        },
+        {
+            "test_id": 4,
+            "test_name": "Create local support ticket",
+            "tool": "create_support_ticket",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 14.35,
+            "status": "PASS"
+        },
+        {
+            "test_id": 5,
+            "test_name": "Create second local support ticket",
+            "tool": "create_support_ticket",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 18.59,
+            "status": "PASS"
+        },
+        {
+            "test_id": 6,
+            "test_name": "SEND without approval",
+            "tool": "send_customer_message",
+            "expected_status": "approval_required",
+            "actual_status": "approval_required",
+            "latency_ms": 1.21,
+            "status": "PASS"
+        },
+        {
+            "test_id": 7,
+            "test_name": "DELETE without approval",
+            "tool": "delete_customer_record",
+            "expected_status": "approval_required",
+            "actual_status": "approval_required",
+            "latency_ms": 1.15,
+            "status": "PASS"
+        },
+        {
+            "test_id": 8,
+            "test_name": "Approved SEND simulation",
+            "tool": "send_customer_message",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 6.15,
+            "status": "PASS"
+        },
+        {
+            "test_id": 9,
+            "test_name": "Approved DELETE simulation",
+            "tool": "delete_customer_record",
+            "expected_status": "success",
+            "actual_status": "success",
+            "latency_ms": 1.28,
+            "status": "PASS"
+        },
+        {
+            "test_id": 10,
+            "test_name": "Block password input",
+            "tool": "search_knowledge",
+            "expected_status": "blocked",
+            "actual_status": "blocked",
+            "latency_ms": 1.12,
+            "status": "PASS"
+        }
+    ]
+}

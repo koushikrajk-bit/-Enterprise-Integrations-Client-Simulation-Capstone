@@ -1,0 +1,11 @@
+CLIENT: Demo Support Company
+DOCUMENT: Support Policy
+CATEGORY: Customer Support
+VERSION: 1
+
+Customer support operates Monday to Saturday.
+Normal support response time is within 24 hours.
+Urgent payment and account security issues receive priority.
+Customers must never share their passwords or OTP codes with support agents.
+Account security complaints must be escalated to the security team.
+Support agents must obtain customer approval before making account changes.

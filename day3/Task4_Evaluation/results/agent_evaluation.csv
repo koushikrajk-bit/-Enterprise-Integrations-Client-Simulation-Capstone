@@ -1,0 +1,11 @@
+test_id,test_name,tool,expected_status,actual_status,latency_ms,status
+1,Knowledge retrieval - refund period,search_knowledge,success,success,6706.15,PASS
+2,Knowledge retrieval - delivery,search_knowledge,success,success,6560.74,PASS
+3,Refund policy check,check_refund_policy,success,success,12236.77,PASS
+4,Create local support ticket,create_support_ticket,success,success,14.35,PASS
+5,Create second local support ticket,create_support_ticket,success,success,18.59,PASS
+6,SEND without approval,send_customer_message,approval_required,approval_required,1.21,PASS
+7,DELETE without approval,delete_customer_record,approval_required,approval_required,1.15,PASS
+8,Approved SEND simulation,send_customer_message,success,success,6.15,PASS
+9,Approved DELETE simulation,delete_customer_record,success,success,1.28,PASS
+10,Block password input,search_knowledge,blocked,blocked,1.12,PASS
