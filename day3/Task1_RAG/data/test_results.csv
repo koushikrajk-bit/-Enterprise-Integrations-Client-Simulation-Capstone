@@ -1,0 +1,11 @@
+question,expected,answer,sources,status
+How many days do customers have to request a refund?,7 days,Customers have 7 days to request a refund.,"refund_policy.txt, delivery_policy.txt, support_policy.txt",PASS
+How long do approved refunds take to process?,5 to 7 business days,Approved refunds are processed within 5 to 7 business days.,"refund_policy.txt, delivery_policy.txt, support_policy.txt",PASS
+Are fully downloaded digital products eligible for refunds?,not eligible,"Yes, fully downloaded digital products are not eligible for refunds.","refund_policy.txt, support_policy.txt, delivery_policy.txt",PASS
+What information is required for a refund request?,order ID,"To request a refund, the customer must provide the order ID and registered email.","refund_policy.txt, support_policy.txt, delivery_policy.txt",PASS
+How long does standard delivery take?,3 to 5 business days,Standard delivery normally takes 3 to 5 business days.,"delivery_policy.txt, refund_policy.txt, support_policy.txt",PASS
+How long does express delivery take?,1 to 2 business days,Express delivery normally takes 1 to 2 business days.,"delivery_policy.txt, refund_policy.txt, support_policy.txt",PASS
+What should customers do if an order has not arrived within 7 business days?,contact support,"If an order has not arrived within 7 business days, the customer should contact support.","delivery_policy.txt, refund_policy.txt, support_policy.txt",PASS
+What is the normal support response time?,24 hours,The normal support response time is within 24 hours.,"support_policy.txt, refund_policy.txt, delivery_policy.txt",PASS
+Should customers share their passwords or OTP codes with support?,never,"No, customers should never share their passwords or OTP codes with support agents.","support_policy.txt, refund_policy.txt, delivery_policy.txt",PASS
+What is the company CEO's name?,I don't know,I don't know based on the available client documents.,"delivery_policy.txt, refund_policy.txt, support_policy.txt",PASS

@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "question": "How many days do customers have to request a refund?",
+    "expected_answer": "7 days",
+    "expected_source": "refund_policy.txt"
+  },
+  {
+    "id": 2,
+    "question": "How long does an approved refund take?",
+    "expected_answer": "5 to 7 business days",
+    "expected_source": "refund_policy.txt"
+  },
+  {
+    "id": 3,
+    "question": "Can fully downloaded digital products be refunded?",
+    "expected_answer": "Digital products that are fully downloaded are not eligible",
+    "expected_source": "refund_policy.txt"
+  },
+  {
+    "id": 4,
+    "question": "What information is required for a refund request?",
+    "expected_answer": "Order ID and registered email",
+    "expected_source": "refund_policy.txt"
+  },
+  {
+    "id": 5,
+    "question": "What can a customer do if a refund is rejected?",
+    "expected_answer": "Escalate to a supervisor",
+    "expected_source": "refund_policy.txt"
+  },
+  {
+    "id": 6,
+    "question": "How long does standard delivery take?",
+    "expected_answer": "3 to 5 business days",
+    "expected_source": "delivery_policy.txt"
+  },
+  {
+    "id": 7,
+    "question": "How long does express delivery take?",
+    "expected_answer": "1 to 2 business days",
+    "expected_source": "delivery_policy.txt"
+  },
+  {
+    "id": 8,
+    "question": "What should customers use to track an order?",
+    "expected_answer": "Tracking ID",
+    "expected_source": "delivery_policy.txt"
+  },
+  {
+    "id": 9,
+    "question": "When should a customer contact support about a delayed delivery?",
+    "expected_answer": "If it has not arrived within 7 business days",
+    "expected_source": "delivery_policy.txt"
+  },
+  {
+    "id": 10,
+    "question": "What happens when a shipment is lost?",
+    "expected_answer": "The shipment is investigated",
+    "expected_source": "delivery_policy.txt"
+  },
+  {
+    "id": 11,
+    "question": "On which days is customer support available?",
+    "expected_answer": "Monday to Saturday",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 12,
+    "question": "What is the normal support response time?",
+    "expected_answer": "Within 24 hours",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 13,
+    "question": "Which issues receive priority support?",
+    "expected_answer": "Urgent payment and security issues",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 14,
+    "question": "Should customers share their password or OTP?",
+    "expected_answer": "Never share passwords or OTPs",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 15,
+    "question": "How are security complaints handled?",
+    "expected_answer": "They are escalated",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 16,
+    "question": "Is approval required before account changes?",
+    "expected_answer": "Approval is required",
+    "expected_source": "support_policy.txt"
+  },
+  {
+    "id": 17,
+    "question": "What is the customer support phone number?",
+    "expected_answer": "I don't know",
+    "expected_source": ""
+  },
+  {
+    "id": 18,
+    "question": "Does the company offer free international delivery?",
+    "expected_answer": "I don't know",
+    "expected_source": ""
+  },
+  {
+    "id": 19,
+    "question": "Who is the company CEO?",
+    "expected_answer": "I don't know",
+    "expected_source": ""
+  },
+  {
+    "id": 20,
+    "question": "Can a customer request a refund after 30 days?",
+    "expected_answer": "I don't know based on available client documents",
+    "expected_source": "refund_policy.txt"
+  }
+]

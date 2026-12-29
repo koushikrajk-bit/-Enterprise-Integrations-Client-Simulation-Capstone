@@ -1,0 +1,10 @@
+CLIENT: Demo Support Company
+DOCUMENT: Refund Policy
+CATEGORY: Billing
+VERSION: 1
+
+Customers can request a refund within 7 days of purchase.
+Refund requests must include the order ID and registered email.
+Approved refunds are processed within 5 to 7 business days.
+Digital products that have been fully downloaded are not eligible for refunds.
+If a refund is rejected, the customer can request escalation to a support supervisor.
